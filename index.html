@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Form</title>
+
+  <style>
+
+      * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+      }
+
+
+      body {
+          font-family: Arial, sans-serif;
+          background-color: #f4f7fb;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          min-height: 100vh;
+          padding: 20px;
+      }
+
+
+      form {
+          background-color: white;
+          padding: 30px;
+          width: 400px;
+          border-radius: 12px;
+          box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      }
+
+
+      form div {
+          margin-bottom: 15px;
+      }
+
+
+      label {
+          display: block;
+          margin-bottom: 6px;
+          font-weight: bold;
+          color: #333;
+      }
+
+
+      input,
+      select,
+      textarea {
+          width: 100%;
+          padding: 10px;
+          border: 1px solid #ccc;
+          border-radius: 8px;
+          font-size: 14px;
+          transition: 0.3s;
+      }
+
+
+      input:focus,
+      select:focus,
+      textarea:focus {
+          border-color: #4a90e2;
+          outline: none;
+          box-shadow: 0 0 5px rgba(74, 144, 226, 0.4);
+      }
+
+
+      textarea {
+          resize: vertical;
+      }
+
+
+      input[type="submit"],
+      input[type="reset"] {
+          width: 48%;
+          cursor: pointer;
+          font-weight: bold;
+          border: none;
+          color: white;
+      }
+
+
+      input[type="submit"] {
+          background-color: #4a90e2;
+      }
+
+
+      input[type="reset"] {
+          background-color: #e74c3c;
+      }
+
+
+      input[type="submit"]:hover {
+          background-color: #357abd;
+      }
+
+      input[type="reset"]:hover {
+          background-color: #c0392b;
+      }
+
+
+      input[type="submit"],
+      input[type="reset"] {
+          display: inline-block;
+          margin-top: 10px;
+      }
+  </style>
+</head>
+
+<body>
+
+<form action="https://formspree.io/f/xqengbya" method="POST">
+
+  <div>
+    <label for="name">First Name:</label>
+
+    <input
+      type="text"
+      required
+      id="name"
+      name="first_name"
+      placeholder="Enter your name">
+  </div>
+
+  <br>
+
+  <div>
+    <label for="lname">Last Name:</label>
+
+    <input
+      type="text"
+      required
+      id="lname"
+      name="last_name"
+      placeholder="Enter your last name">
+  </div>
+
+  <br>
+
+  <div>
+    <label for="email">Email Address:</label>
+
+    <input
+      type="email"
+      required
+      id="email"
+      name="email"
+      placeholder="Enter your active email">
+  </div>
+
+  <br>
+
+  <div>
+    <label for="birthday">Birth Date:</label>
+
+    <input
+      type="date"
+      required
+      id="birthday"
+      name="birth_date">
+  </div>
+
+  <br>
+
+  <div>
+    <label for="course">Choose a course:</label>
+
+    <select name="course" id="course">
+
+      <option value="select">Select</option>
+
+      <option value="Special Grammar">
+        Special Grammar
+      </option>
+
+      <option value="A1 English">
+        A1 English
+      </option>
+
+      <option value="A2 English">
+        A2 English
+      </option>
+
+      <option value="B1 English">
+        B1 English
+      </option>
+
+      <option value="B2 English">
+        B2 English
+      </option>
+
+      <option value="Advanced English">
+        Advanced English
+      </option>
+
+      <option value="Chinese Language">
+        Chinese Language
+      </option>
+
+      <option value="German Language">
+        German Language
+      </option>
+
+      <option value="Introduction to Mathematics">
+        Introduction to Mathematics
+      </option>
+
+    </select>
+  </div>
+
+  <br>
+
+  <div>
+    <label for="gender">Gender:</label>
+
+    <select name="gender" id="gender">
+
+      <option value="select">Select</option>
+
+      <option value="Male">Male</option>
+
+      <option value="Female">Female</option>
+
+      <option value="Other">Other</option>
+
+    </select>
+  </div>
+
+  <br>
+
+  <div>
+    <label for="message">
+      Why are you interested in taking our courses:
+    </label>
+
+    <br>
+    <br>
+
+    <textarea
+      id="message"
+      name="message"
+      rows="5"
+      cols="40">
+      </textarea>
+  </div>
+
+  <br>
+
+  <input type="submit" value="Submit">
+
+  <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
